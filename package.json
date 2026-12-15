@@ -1,0 +1,5 @@
+{
+  "name": "qejop",
+  "version": "0.1.0",
+  "description": "qejop - leap second for dates and durations, in TypeScript"
+}

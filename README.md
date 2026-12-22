@@ -1,6 +1,6 @@
 # qejop
 
-Small TypeScript command for leap second across dates and durations, written so the output can be committed and diffed.
+With a default limit of 5741 findings, qejop is a TypeScript library for leap seconds handling in date time values, adding leap second support where most parsers have none.
 
 qejop - leap second for dates and durations, in TypeScript
 
